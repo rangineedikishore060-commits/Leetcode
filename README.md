@@ -297,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/rangineedikishore060-commits/Leetcode/tree/master/0051-n-queens) |
+| [0077-combinations](https://github.com/rangineedikishore060-commits/Leetcode/tree/master/0077-combinations) |
 | [0131-palindrome-partitioning](https://github.com/rangineedikishore060-commits/Leetcode/tree/master/0131-palindrome-partitioning) |
 ## Algorithm X
 |  |
