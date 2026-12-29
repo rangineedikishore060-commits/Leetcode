@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1389-create-target-array-in-the-given-order](https://github.com/rangineedikishore060-commits/Leetcode/tree/master/1389-create-target-array-in-the-given-order) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/rangineedikishore060-commits/Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/rangineedikishore060-commits/Leetcode/tree/master/1470-shuffle-the-array) |
+| [1534-count-good-triplets](https://github.com/rangineedikishore060-commits/Leetcode/tree/master/1534-count-good-triplets) |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/rangineedikishore060-commits/Leetcode/tree/master/1637-widest-vertical-area-between-two-points-containing-no-points) |
 | [1652-defuse-the-bomb](https://github.com/rangineedikishore060-commits/Leetcode/tree/master/1652-defuse-the-bomb) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/rangineedikishore060-commits/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/rangineedikishore060-commits/Leetcode/tree/master/0204-count-primes) |
+| [1534-count-good-triplets](https://github.com/rangineedikishore060-commits/Leetcode/tree/master/1534-count-good-triplets) |
 | [1952-three-divisors](https://github.com/rangineedikishore060-commits/Leetcode/tree/master/1952-three-divisors) |
 | [2761-prime-pairs-with-target-sum](https://github.com/rangineedikishore060-commits/Leetcode/tree/master/2761-prime-pairs-with-target-sum) |
 | [3044-most-frequent-prime](https://github.com/rangineedikishore060-commits/Leetcode/tree/master/3044-most-frequent-prime) |
